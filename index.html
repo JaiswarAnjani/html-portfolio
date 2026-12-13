@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anjani Jaiswar — Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; } body { font-family: Arial, Helvetica, sans-serif; color: #1f2937; line-height: 1.6; }
+    header { background: #0f2a4a; color: #ffffff; text-align: center; padding: 48px 20px 36px; } header img { width: 110px; height: 110px; border-radius: 50%; border: 4px solid #38bdf8; }
+    header h1 { font-size: 34px; margin-top: 14px; } header p { color: #bae6fd; font-size: 17px; }
+    nav { background: #123a63; text-align: center; padding: 12px; } nav a { color: #ffffff; text-decoration: none; margin: 0 16px; font-weight: bold; }
+    nav a:hover { color: #38bdf8; } main { max-width: 960px; margin: 0 auto; padding: 24px 20px; }
+    section { margin-bottom: 40px; } h2 { color: #0f2a4a; border-bottom: 3px solid #38bdf8; padding-bottom: 6px; margin-bottom: 16px; }
+    ul.skills { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; } ul.skills li { background: #e0f2fe; color: #0f2a4a; padding: 8px 16px; border-radius: 20px; font-weight: bold; }
+    .projects { display: flex; flex-wrap: wrap; gap: 20px; } article.card { flex: 1 1 260px; border: 1px solid #dbeafe; border-radius: 12px; overflow: hidden; }
+    article.card img { width: 100%; display: block; } article.card div { padding: 16px; }
+    article.card h3 { color: #0f2a4a; margin-bottom: 8px; } article.card a { color: #0284c7; font-weight: bold; text-decoration: none; }
+    form label { display: block; font-weight: bold; margin: 14px 0 6px; } form input, form textarea { width: 100%; padding: 11px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px; }
+    form button { margin-top: 18px; background: #0284c7; color: #ffffff; border: none; padding: 12px 30px; border-radius: 8px; font-size: 16px; cursor: pointer; } form button:hover { background: #0369a1; }
+    footer { background: #0f2a4a; color: #bae6fd; text-align: center; padding: 22px; } footer a { color: #ffffff; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="images/profile.png" alt="Profile illustration of Anjani Jaiswar">
+    <h1>Anjani Jaiswar</h1>
+    <p>BSc Computer Science Student | Web Developer | Mumbai, India</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Hello! I am a third-year <strong>BSc Computer Science</strong> student at
+        <strong>Lords Universal College</strong>, Mumbai University. I build practical
+        web projects and learn by making real things — from public-information websites
+        to browser games. My focus areas are web development with HTML, CSS and
+        JavaScript, Python programming, and data analysis with Excel and Google Sheets.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul class="skills">
+        <li>HTML</li> <li>CSS</li> <li>JavaScript</li>
+        <li>Python</li> <li>Web Development</li> <li>Data Analysis</li>
+        <li>Microsoft Excel</li> <li>Google Sheets</li> <li>GitHub</li>
+        <li>Problem Solving</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="projects">
+
+        <article class="card">
+          <img src="images/helpindia.png" alt="HelpIndia website banner showing government schemes help">
+          <div>
+            <h3>HelpIndia</h3>
+            <p>A public-information website that helps Indian citizens discover
+               government schemes and citizen services.</p>
+            <p><a href="https://helpindia.netlify.app" target="_blank">Visit HelpIndia</a></p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/nightowl.png" alt="NightOwl app banner showing late-night emergency services">
+          <div>
+            <h3>NightOwl</h3>
+            <p>A late-night and emergency services finder that shows which essential
+               services are open near you, right now.</p>
+            <p><a href="https://nightowl-live.netlify.app" target="_blank">Visit NightOwl</a></p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/netflix.png" alt="Netflix dataset cleaning project banner with charts">
+          <div>
+            <h3>Netflix Dataset Cleaning</h3>
+            <p>Cleaned Kaggle's Netflix Movies and TV Shows dataset (8,807 rows) in
+               Google Sheets and Excel, ready for analysis.</p>
+            <p><a href="https://github.com/JaiswarAnjani/netflix-dataset-cleaning" target="_blank">View on GitHub</a></p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Anjani Jaiswar |
+       <a href="https://github.com/JaiswarAnjani" target="_blank">GitHub</a> |
+       <a href="https://www.linkedin.com/in/anjani-jaiswar-b902b4456/" target="_blank">LinkedIn</a>
+    </p>
+  </footer>
+
+</body>
+</html>
